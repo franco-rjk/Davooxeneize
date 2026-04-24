@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Davoo Xeneize</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-trail" id="cursorTrail"></div>
+    <canvas id="confettiCanvas"></canvas>
+    <div class="noise-overlay"></div>
+
+    <!-- NAV -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-d">D</span><span class="logo-rest">AVOO</span>
+            <span class="logo-x">X</span>
+        </div>
+        <div class="nav-links">
+            <a href="#inicio" class="nav-link">INICIO</a>
+            <a href="#sobre" class="nav-link">SOBRE MÍ</a>
+            <a href="#contenido" class="nav-link">CONTENIDO</a>
+            <a href="#redes" class="nav-link">REDES</a>
+            <a href="#contacto" class="nav-link">CONTACTO</a>
+        </div>
+        <a href="https://kick.com/davooxeneize" target="_blank" class="nav-live">
+            <span class="live-dot"></span> EN VIVO
+        </a>
+    </nav>
+
+    @RenderBody()
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-stripes">
+            <div class="fs fs-blue"></div>
+            <div class="fs fs-gold"></div>
+            <div class="fs fs-blue"></div>
+        </div>
+        <div class="footer-inner">
+            <div class="footer-crest">💙</div>
+            <div class="footer-name">DAVOO XENEIZE</div>
+            <p class="footer-sub">Youtuber · Streamer · Xeneize de alma</p>
+            <p class="footer-copy">© 2025 David Quint — Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
